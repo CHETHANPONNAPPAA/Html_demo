@@ -1,0 +1,256 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Header styles */
+header {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Main content styles */
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.theme-controls {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.theme-button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.theme-button:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.theme-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.theme-button.toggle-mode {
+    background-color: #34495e;
+}
+
+.theme-button.toggle-mode:hover {
+    background-color: #2c3e50;
+}
+
+body.light-mode {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+body.light-mode header {
+    background-color: #2c3e50;
+}
+
+body.light-mode section {
+    background-color: white;
+    color: #333;
+}
+
+body.light-mode section h2 {
+    color: #2c3e50;
+}
+
+body.light-mode section p {
+    color: #555;
+}
+
+body.light-mode .system-components li {
+    background-color: #ecf0f1;
+    color: #333;
+    border-left-color: #3498db;
+}
+
+body.light-mode footer {
+    background-color: #2c3e50;
+}
+
+/* Dark mode styles */
+body.dark-mode {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+body.dark-mode header {
+    background-color: #111111;
+}
+
+body.dark-mode section {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+body.dark-mode section h2 {
+    color: #ffffff;
+}
+
+body.dark-mode section p {
+    color: #cccccc;
+}
+
+body.dark-mode .system-components li {
+    background-color: #333333;
+    color: #ffffff;
+    border-left-color: #ffffff;
+}
+
+body.dark-mode footer {
+    background-color: #111111;
+}
+
+body.light-mode {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+body.light-mode header {
+    background-color: #f0f0f0;
+}
+
+body.light-mode section {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+body.light-mode section h2 {
+    color: #000000;
+}
+
+body.light-mode section p {
+    color: #333333;
+}
+
+body.light-mode .system-components li {
+    background-color: #f5f5f5;
+    color: #000000;
+    border-left-color: #000000;
+}
+
+body.light-mode footer {
+    background-color: #f0f0f0;
+}
+
+section {
+    background-color: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+}
+
+section p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+section ol,
+section ul {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+}
+
+section li {
+    margin-bottom: 0.5rem;
+    line-height: 1.8;
+}
+
+.system-components {
+    list-style: none;
+    margin-left: 0;
+}
+
+.system-components li {
+    background-color: #ecf0f1;
+    padding: 0.5rem 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 4px;
+    border-left: 4px solid #3498db;
+}
+
+/* Footer styles */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    section {
+        padding: 1rem;
+    }
+    
+    section h2 {
+        font-size: 1.5rem;
+    }
+    
+    section p {
+        font-size: 1rem;
+    }
+}
